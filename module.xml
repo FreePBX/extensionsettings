@@ -2,7 +2,7 @@
   <rawname>extensionsettings</rawname>
   <repo>unsupported</repo>
   <name>Extension Settings</name>
-  <version>18.0.2</version>
+  <version>18.0.1.1</version>
   <publisher>Sangoma Technologies Corporation</publisher>
   <more-info>https://sangomakb.atlassian.net/wiki/spaces/PG/pages/26804339/PBX+GUI+-+Extension+Settings</more-info>
   <license>GPLv3+</license>
@@ -13,7 +13,7 @@
     <extensionsettings>Extension Settings</extensionsettings>
   </menuitems>
 	<changelog>
-		*18.0.2* Packaging of ver 18.0.2
+		*18.0.1.1* Packaging of ver 18.0.1.1
 		*18.0.1* initial release
 	</changelog>
   <md5sum>c62830a311338fa38b1aa0e9f9284fc3</md5sum>
