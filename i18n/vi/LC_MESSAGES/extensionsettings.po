@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-06-20 05:50+0000\n"
+"POT-Creation-Date: 2026-12-14 01:49-0500\n"
 "PO-Revision-Date: 2017-07-04 09:33+0200\n"
 "Last-Translator: PETER <ftek@ymail.com>\n"
 "Language-Team: Vietnamese <http://weblate.freepbx.org/projects/freepbx/"
@@ -21,27 +21,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2.4\n"
 
-#: views/view.grid.php:24
+#: views/view.grid.php:5
+msgid "Add Extension"
+msgstr ""
+
+#: views/view.grid.php:30
 msgid "Busy"
 msgstr ""
 
-#: views/view.grid.php:34
+#: views/view.grid.php:40
 msgid "CF"
 msgstr ""
 
-#: views/view.grid.php:35
+#: views/view.grid.php:41
 msgid "CFB"
 msgstr ""
 
-#: views/view.grid.php:36
+#: views/view.grid.php:42
 msgid "CFU"
 msgstr ""
 
-#: views/view.grid.php:32
+#: views/view.grid.php:38
 msgid "CW"
 msgstr ""
 
-#: views/view.grid.php:20
+#: views/view.grid.php:26
 msgid "Call status"
 msgstr "Trạng thái cuộc gọi"
 
@@ -57,7 +61,7 @@ msgstr ""
 "Tạo một danh sách tất cả các máy nhanh và các cài đặt hiện tại của nó đối "
 "với CW, CF, CFB, CFU, VMXB và VMXU"
 
-#: views/view.grid.php:33
+#: views/view.grid.php:39
 msgid "DND"
 msgstr ""
 
@@ -65,7 +69,7 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: views/view.grid.php:17
+#: views/view.grid.php:23
 msgid "Extension"
 msgstr "Máy nhánh"
 
@@ -78,19 +82,19 @@ msgstr "Cài đặt máy nhánh"
 msgid "Extensions"
 msgstr ""
 
-#: views/view.grid.php:30
+#: views/view.grid.php:36
 msgid "FM"
 msgstr ""
 
-#: views/view.grid.php:31
+#: views/view.grid.php:37
 msgid "FM-list"
 msgstr ""
 
-#: views/view.grid.php:19
+#: views/view.grid.php:25
 msgid "Follow-Me"
 msgstr "Follow me- Tính năng tự động chuyển cuộc gọi đến 1 máy nhánh khác"
 
-#: Extensionsettings.class.php:174 views/view.grid.php:26
+#: Extensionsettings.class.php:174 views/view.grid.php:32
 msgid "Operator"
 msgstr ""
 
@@ -99,15 +103,15 @@ msgstr ""
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
 
-#: views/view.grid.php:27
+#: views/view.grid.php:33
 msgid "Press 0"
 msgstr ""
 
-#: views/view.grid.php:28
+#: views/view.grid.php:34
 msgid "Press 1"
 msgstr ""
 
-#: views/view.grid.php:29
+#: views/view.grid.php:35
 msgid "Press 2"
 msgstr ""
 
@@ -115,15 +119,15 @@ msgstr ""
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: views/view.grid.php:23
+#: views/view.grid.php:29
 msgid "Status"
 msgstr "Trạng thái"
 
-#: views/view.grid.php:25
+#: views/view.grid.php:31
 msgid "Unavail"
 msgstr ""
 
-#: views/view.grid.php:18
+#: views/view.grid.php:24
 msgid "VmX Locator"
 msgstr "Bộ định vị VmX"
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-22 06:12-0400\n"
+"POT-Creation-Date: 2026-12-14 01:49-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -18,27 +18,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: views/view.grid.php:24
+#: views/view.grid.php:5
+msgid "Add Extension"
+msgstr ""
+
+#: views/view.grid.php:30
 msgid "Busy"
 msgstr ""
 
-#: views/view.grid.php:34
+#: views/view.grid.php:40
 msgid "CF"
 msgstr ""
 
-#: views/view.grid.php:35
+#: views/view.grid.php:41
 msgid "CFB"
 msgstr ""
 
-#: views/view.grid.php:36
+#: views/view.grid.php:42
 msgid "CFU"
 msgstr ""
 
-#: views/view.grid.php:32
+#: views/view.grid.php:38
 msgid "CW"
 msgstr ""
 
-#: views/view.grid.php:20
+#: views/view.grid.php:26
 msgid "Call status"
 msgstr ""
 
@@ -52,7 +56,7 @@ msgid ""
 "CFU, VMXB and VMXU"
 msgstr ""
 
-#: views/view.grid.php:33
+#: views/view.grid.php:39
 msgid "DND"
 msgstr ""
 
@@ -60,7 +64,7 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: views/view.grid.php:17
+#: views/view.grid.php:23
 msgid "Extension"
 msgstr ""
 
@@ -73,19 +77,19 @@ msgstr ""
 msgid "Extensions"
 msgstr ""
 
-#: views/view.grid.php:30
+#: views/view.grid.php:36
 msgid "FM"
 msgstr ""
 
-#: views/view.grid.php:31
+#: views/view.grid.php:37
 msgid "FM-list"
 msgstr ""
 
-#: views/view.grid.php:19
+#: views/view.grid.php:25
 msgid "Follow-Me"
 msgstr ""
 
-#: Extensionsettings.class.php:174 views/view.grid.php:26
+#: Extensionsettings.class.php:174 views/view.grid.php:32
 msgid "Operator"
 msgstr ""
 
@@ -94,15 +98,15 @@ msgstr ""
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
 
-#: views/view.grid.php:27
+#: views/view.grid.php:33
 msgid "Press 0"
 msgstr ""
 
-#: views/view.grid.php:28
+#: views/view.grid.php:34
 msgid "Press 1"
 msgstr ""
 
-#: views/view.grid.php:29
+#: views/view.grid.php:35
 msgid "Press 2"
 msgstr ""
 
@@ -110,14 +114,14 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: views/view.grid.php:23
+#: views/view.grid.php:29
 msgid "Status"
 msgstr ""
 
-#: views/view.grid.php:25
+#: views/view.grid.php:31
 msgid "Unavail"
 msgstr ""
 
-#: views/view.grid.php:18
+#: views/view.grid.php:24
 msgid "VmX Locator"
 msgstr ""
